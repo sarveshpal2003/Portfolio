@@ -1,0 +1,472 @@
+html{
+    scroll-behavior: smooth;
+}
+
+:root{
+    --primary-orange:#ff3700f7;
+    --dark-bg:#1A1A1A;
+    --light-gray:#E0E0E0;
+    --white:#FFFFFF;
+}
+
+body{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin: 0;
+    background-color: #101010;
+
+}
+
+.navbar{
+    background-color:whitesmoke;
+    color: white;
+    padding: 5px 20px;
+    transition: 0.4s;
+    box-shadow: inset 4px 10px 20px #cccccc,
+    inset -10px 5px 20px #cccccc,
+    inset 4px -10px 20px #cccccc;
+    z-index: 1;
+}
+
+.nav-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    height: 30px;
+    width: 70px;
+}
+
+.logo img{
+    height: 100%;
+    object-fit: cover;
+}
+
+.hamburger{
+    font-size: 24px;
+    cursor: pointer;
+    display: none;
+    transition: 0.3s;
+    color: #1c1c1c;
+}
+
+.hamburger:hover{
+    /* background-color: #e1ddddd1; */
+    padding: 4px 6px;
+    border-radius: 8px;
+}
+
+.menu{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    gap: 20px;
+    transition: 0.4s;
+}
+
+.menu a{
+    font-size: 12px;
+    color: #1c1c1c;
+    text-decoration: none;
+}
+
+@media(max-width:768px){
+    .hamburger{
+        display: block;
+    }
+
+    .menu{
+        flex-direction: column;
+        align-items: center;
+        overflow: hidden;
+        max-height: 0;
+        gap: 15px;
+        transition: max-height 0.4s ease-out;
+    }
+
+    .navbar.active .menu{
+        max-height: 300px;
+    }
+}
+
+.hero{
+    background-color: #ddf247 ;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 10px;
+    min-height:70vh;
+    border-radius: 0 0 50px 50px;
+}
+
+.hero-content h1{
+    color: #1A1A1A;
+    font-size:30px;
+    line-height:1;
+    margin-bottom: 20px;
+    font-weight:bold;
+}
+
+.hero-content h1 #color{
+    color:#fff;
+    text-align:right;
+}
+
+.bio{
+    color: #1c1c1c;
+    font-size: 12px;
+}
+
+.hire-btn{
+     background-color:#1c1c1c;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 30px;
+    margin-right: 8px;
+    box-shadow: -6px 5px 0 #e5e0e0;
+    cursor: pointer;
+}
+
+.work-btn{
+    background-color: #f1f1f1;
+    color: #1c1c1c;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow:6px 5px 0 #1c1c1c;
+    margin-top:60px ;
+    border: 1px solid #f1f1f1;
+}
+
+
+.tools{
+    min-height:70vh;
+    padding: 5px 10px;
+    background-color: #101010;
+    border-radius: 60px;
+}
+
+.tools h1{
+    text-align: center;
+    font-size: 30px;
+    color: #ffffff;
+}
+
+.tools p {
+    text-align: center;
+    color:#ffffff;
+    font-size: 12px;
+}
+
+
+/* the card has the scroll down aniamtion */
+.cards{
+    padding: 60px 5px;
+    display: grid;
+    flex-wrap: wrap;
+    grid-template-columns:repeat(2,1fr);
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.6s ease;
+    opacity:0;
+    transform: translateY(60px);
+}
+
+/* this is use to control the animation */
+.cards.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.cards .card1{
+    background-color:#1c1c1c;
+    padding: 20px 10px;
+    border-radius: 10px;
+    border: 1px solid #ddf247;
+    box-shadow: inset 0 0 5px #ddf247;
+}
+
+.card1 h2{
+    margin-bottom: 26px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.card1 .front{
+    text-align: center;
+    display:flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.card1 .front div{
+    background-color:var(--white);
+    color: #1c1c1c;
+    padding: 5px 10px;
+    font-size: 10px;
+    border-radius: 12px;
+    border: 1px solid #c0ca98;
+}
+
+
+.projects{
+    min-height:100vh;
+    padding: 5px 10px;
+    background-color:#ddf247;
+    border-radius: 50px 50px 0 0;
+}
+
+.pro{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px 5px;
+    transition:all 0.6s ease;
+    opacity: 0;
+    transform: translateY(60px);
+}
+
+.pro.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.projects h1{
+   text-align:center;
+   font-size:30px;
+   font-weight: 600;
+   color:#101010;
+}
+
+.project1{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    flex-direction:row;
+    padding:10px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    border: 1px solid black;
+    background-color: transparent;
+}
+
+.project1:hover{
+    box-shadow: 8px 4px #1A1A1A;
+    transform:translateY(10px);
+}
+
+.project1 img{
+    height: 150px;
+    width: 150px;
+    border-radius: 12px;
+    object-fit:fill;
+    margin-right: 18px;
+}
+
+.project1 h3{
+    font-size: 14px;
+    color: #1c1c1c;
+    text-align:center;
+}
+
+
+@keyframes appear{
+    0%{
+        opacity: 0;
+       scale: 0;
+    }
+    100%{
+        opacity: 1;
+        scale: 0.9;
+    }
+}
+
+.certificate{
+    min-height: 100vh;
+    padding: 20px;
+    background-color: #101010;
+    border-radius: 60px;
+}
+
+.title{
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 30px;
+    color: #ffffff;
+    padding: 10px;
+}
+
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);/*2 columns on desktop*/
+    gap: 15px;
+}
+
+.card{
+    background-color:#1c1c1c;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 10px #000,
+    inset 0 0 8px #000;
+    display: flex;
+    flex-direction: column;
+    transition: 0.3s;
+    margin: 10px 15px;
+}
+
+.card:hover{
+    opacity:0.6;
+    box-shadow:  -6px 3px 10px #e5e0e0;
+}
+
+.card img{
+    width: 100% auto;
+    height: 200px;
+    object-fit:fill;
+    padding:5px;
+    border-radius: 12px;
+}
+
+.card p{
+    color: #ffffff;
+    /* padding: 10px; */
+    text-align: center;
+    font-weight: bold;
+}
+
+.footer{
+    background-color: #ddf247;
+    min-height: 250px;
+    padding: 10px 20px;
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    justify-content:center;
+    gap: 10px;
+    border-radius: 50px 50px 0 0;
+}
+
+.heading{
+  margin-top: 20px;
+}
+
+.heading a{
+    color: #1A1A1A;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: 800;
+    text-align: center;
+}
+
+.footer-links{
+    padding: 5px 10px;
+}
+
+.footer-links a{
+    margin-right: 23px;
+    font-size: 12px;
+    text-decoration:none;
+    color:#626060;
+}
+
+.footer-icon{
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+}
+
+.footer-icon div{
+    border: 1.5px solid #1c1c1c;
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    animation: bounce 1.5s linear infinite;
+}
+
+@keyframes bounce{
+    0%{
+        transform: translateY(0);
+    }
+    50%{
+        transform: translateY(-5px);
+    }
+    100%{
+        transform: translateY(-10px);
+    }
+}
+
+.footer-icon i{
+    font-size: 16px;
+    color: #282828;
+    transform:translateX(8px);
+}
+
+
+.footer-p{
+    padding: 10px 0;
+}
+
+.footer-p p {
+    color: #626060;
+    font-size: 10px;
+}
+
+.footer-p i{
+    color: #626060;
+}
+
+.footer-p span{
+    color:#1c1c1c;
+    font-size:12px;
+    font-weight: 600;
+}
+
+@media (max-width:768px){
+    .gallery{
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .cards{
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .pro{
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+        gap: 20px;
+        padding: 15px 20px;
+    }
+    .navbar .hamburger{
+        display:block;
+    }
+
+    .nav-links{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        overflow: hidden;
+        max-height: 0;
+        transition: max-height 0.4s ease-out;
+    }
+
+    .navbar.active .nav-links{
+        max-height: 300px;
+    } 
+
+    .contact-btn{
+        display: none;
+    }
+}
+

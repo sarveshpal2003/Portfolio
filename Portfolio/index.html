@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <div class="navbar" id="navbar">
+
+        <div class="nav-top">
+            <div class="logo"><img src="img/logo.png" alt="Logo"></div>
+            <div class="hamburger" onclick="toggleMenu()">&#9776</div>
+        </div>
+
+        <div class="menu">
+            <a href="#about">Home</a>
+            <a href="#skills">Skill</a>
+            <a href="#projects">Project</a>
+            <a href="#certificate">Certificate</a>
+        </div>
+    </div>
+
+    <section class="hero" id="about">
+        <div class="hero-content">
+            <h1>Hi, I'm <br><span id="color">Sarvesh</span></h1>
+            <p class="bio">Software Developer | AI & Frontend Engineer</p>
+            <p class="bio">I am very paiosinte programming  with more than 10 years of exprience</p>
+            <button class="hire-btn">Hire Me</button>
+            <button class="work-btn">View Work</button>
+        </div>
+    </section>
+
+    <div class="tools" id="skills"> 
+        <h1 id="">Skills & Expertise</h1>
+        <p id="">Technical proficiency through hands-on exprience.</p>
+     <section class="cards hidden" id="dom">
+        <div class="card1">
+            <h2>Frontend Development</h2>
+            <div class="front">
+                <div>HTML</div>
+                <div>CSS</div>
+                <div>JAVASCRIPT</div>
+                <div>BOOTSTRAP</div>
+                <div>TAILWIND CSS</div>
+                <div>GSAP</div>
+                <div>THREEJS</div>
+            </div>
+        </div>
+         <div class="card1">
+            <h2>Tools</h2>
+            <div class="front">
+                <div>VS_CODE</div>
+                <div>GIT</div>
+                <div>GITHUB</div>
+                <div>CANVA</div>
+                <div>FIGMA</div>
+            </div>
+        </div>
+          <div class="card1">
+            <h2>Ai & Machine learing</h2>
+            <div class="front">
+                <div>SVM</div>
+                <div>RANDOM FOREST</div>
+                <div>NAIVE BAYES</div>
+                <div>DECISION TREE</div>
+            </div>
+        </div>
+    </section>
+    </div>
+
+    <section class="projects" id="projects">
+        <h1>Latest Projects</h1>
+       <div class="pro hidden" id="dom">
+          <div class="project1 block">
+                <img src="img/bg1.jpg" alt="Project1">
+                <h3>Personal Portfolio</h3>
+         </div>
+         <div class="project1 block" id="dom">
+                <img src="img/bg3.png" alt="Project2">
+                <h3>Notes App</h3>
+         </div>
+          <div class="project1 block">
+                <img src="img/bg4.png" alt="Project2">
+                <h3>Whatsapp Clone</h3>
+         </div>
+       </div>
+    </section>
+
+    <section class="certificate" id="certificate">
+           <h1 class="title">My Certificate </h1>
+    <div class="gallery">
+        <div class="card">
+            <img src="img/deloitte completion_certificate_page-0001.jpg" alt="Photo 1">
+            <p>Deloitte Job Technology</p>
+        </div>
+        <div class="card">
+            <img src="img/ml certificate.jpg" alt="Photo 2">
+            <p>Machine Learning Quiz</p>
+        </div>
+        <div class="card">
+            <img src="img/Netflix clone.jpg" alt="Photo 3">
+            <p>Netflix Clone</p>
+        </div>
+        <div class="card">
+            <img src="img/hero.jpg" alt="Photo 4">
+            <p>Hero Pic</p>
+         </div>
+    </div>
+    </section>
+
+    <footer class="footer">
+        <div class="heading">
+            <a href="Logo">MacFram.com</a>
+        </div>
+
+        <div class="footer-links">
+            <a href="#about">Home</a>
+             <a href="#skills">Skill</a>
+              <a href="#projects">Project</a>
+               <a href="#certificate">Certificate</a>
+        </div>
+
+        <div class="footer-icon">
+            <div><a href=""><i class="fa-regular fa-envelope"></i></a></div>
+            <div><a href=""><i class="fa-brands fa-linkedin"></i></a></div>
+            <div><a href=""><i class="fa-brands fa-github"></i></a></div>
+        </div>
+
+        <div class="footer-p">
+            <p>Copyright @2026 All rights reserved | This is made with <i class="fa-solid fa-heart"></i> by <span>MacFram.com</span>
+            </p>
+        </div>
+    </footer>
+    <script src="https://kit.fontawesome.com/6fa031a3fd.js" crossorigin="anonymous"></script>
+    <script src="light.js"defer></script>
+</body>
+</html>
